@@ -1,8 +1,8 @@
 {
   "channel": "c",
   "packageName": "ru.dustytrail.nativeapp",
-  "versionCode": 22,
-  "versionName": "0.1.23c",
+  "versionCode": 23,
+  "versionName": "0.1.24c",
   "size": 9150931,
-  "sha256": "84395cc314a5e31a513a4e32d9b4bea2df74043b6fc91e2532658c24a5c106ee"
+  "sha256": "dd64d9636b395ce8f6c4c0c13781523189ee681471dfc6da6d370b5de41fdafa"
 }
